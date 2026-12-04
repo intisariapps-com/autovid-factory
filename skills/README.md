@@ -4,9 +4,11 @@ Setiap folder provider (`GPT/`, `Claude/`, `Gemini/`, `Antigravity/`) murni memu
 
 | Berkas ZIP Resmi Berversi | Jenis & Peran | Versi Mandiri |
 |---|---|---|
-| `01-flow-storyboard-director-v3.1.0.zip` | Single-Skill (Flow & Intisari Storyboard Director) | `v3.1.0` |
+| `01-flow-storyboard-director-v3.6.0.zip` | Single-Skill (Flow & Intisari Storyboard Director) | `v3.6.0` |
 | `02-realita-pov-scriptwriter-v2.0.0.zip` | Single-Skill (Realita POV Scriptwriter) | `v2.0.0` |
 | `03-faceless-documentary-script-v2.0.0.zip` | Single-Skill (Faceless Documentary Scriptwriter) | `v2.0.0` |
+| `04-capcut-editing-director-v1.9.0.zip` | Single-Skill (Intisari CapCut Editing Director) | `v1.9.0` |
+| `05-intisari-project-manager-v2.0.0.zip` | Single-Skill (Intisari Project Manager) | `v2.0.0` |
 
 - **Standar Murni Berversi**: Setiap berkas ZIP selalu memiliki nama versi di belakangnya (misal `01-flow-storyboard-director-v3.0.0.zip`). Tidak ada lagi alias file zip tanpa versi.
 - **Preservasi Arsip**: Saat nomor versi di `version.json` dinaikkan dan di-build ulang, berkas versi lama tetap tersimpan utuh dan berkas versi baru akan otomatis dibuat.
